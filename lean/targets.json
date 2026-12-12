@@ -9,5 +9,35 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-210252-2F6C-VegaSparseHalvesAtIndexTwo",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "If $r_0$ is retained, the index-two variants with or without $y$ have sparse halves in every blow-up with minimum degree greater than a third of the order.",
+          "title": "Sparse halves in the full index-two Vega graph and its first deletion",
+          "value": "The proof uses an additional symmetry of the index-two variants."
+        },
+        "zh": {
+          "statement": "对保留 $r_0$ 的二阶变体，无论是否保留 $y$，任意最小度大于顶点数三分之一的吹胀图都有稀疏半集。",
+          "title": "完整二阶 Vega 图及其一种删点变体的稀疏半集",
+          "value": "使完整二阶 Vega 图及其一种删点变体的稀疏半集成为可独立核验的 Lean 命题。"
+        }
+      },
+      "source": {
+        "authors": [
+          "César Bispo",
+          "Walner Mendonça",
+          "Guilherme Oliveira Mota"
+        ],
+        "locator": "Section 5, pages 9 and 10, Lemma 5.2",
+        "path": "README.md",
+        "prior_credit": "César Bispo Walner Mendonça Guilherme Oliveira Mota give the stated result or question.",
+        "revision": "7d9f401093d51c6ecc6e609691a48adf95c30a2e",
+        "sha256": "baff0b854649021e79b7d9a87d167cf4a747dba0d8818485c894e042b69e3261"
+      },
+      "state": "preparing",
+      "target_digest": "3a9e3fcafee0116ca9d2098ecbbc5c3ee4d75321ac7f3ef89ee4fea66ecd5f17"
+    }
+  }
 }
