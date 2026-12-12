@@ -24,6 +24,30 @@
           "value": "使完整二阶 Vega 图及其一种删点变体的稀疏半集成为可独立核验的 Lean 命题。"
         }
       },
+      "review": {
+        "boundary_cases": "The half size uses integer division, including odd orders and the smallest allowed base index.",
+        "correspondence": {
+          "conclusion": "If $r_0$ is retained, the index-two variants with or without $y$ have sparse halves in every blow-up with minimum degree greater than a third of the order.",
+          "correspondence": "The Lean graph uses a finite vertex type and counts distinct edges in the induced graph. Base vertices and their deleted cases are represented directly.",
+          "definitions": "A sparse half has half of all vertices rounded down and at most one fiftieth of the square of the graph order in induced edges. Graphs are finite, simple and undirected. A Vega graph has index at least two and may omit the indicated apex, the first red border vertex, both, or neither. In a blow-up every retained part is nonempty.",
+          "hypotheses": "The displayed assumptions are quantified before the claimed bound, incidence invariant or existence statement.",
+          "reviewer": "site-review-fMph8f6XwOl_yuycdYzSFWABDCn36QlMvS-lc-LYzOo",
+          "scope": "The proof uses an additional symmetry of the index-two variants.",
+          "source_statement": "Read the quoted clause in Section 5, pages 9 and 10, Lemma 5.2 of the fixed edition."
+        },
+        "dependencies": "Mathlib finite simple graphs, finsets, finite cardinality, and rational arithmetic.",
+        "domains": "A sparse half has half of all vertices rounded down and at most one fiftieth of the square of the graph order in induced edges. Graphs are finite, simple and undirected. A Vega graph has index at least two and may omit the indicated apex, the first red border vertex, both, or neither. In a blow-up every retained part is nonempty.",
+        "evidence": {
+          "audit_sha256": "4f7a6d85320ed1d07c7bb4e985d9d48ea257cbe08223c411ee7963d8431433f4",
+          "owner_pull_request": 1,
+          "proposal_sha256": "fbebb0d2930ded0e618836dae87d764670f33397a23b6afb51920636b8d686de"
+        },
+        "nonvacuity": "The full index-two Vega base has a regular blow-up on thirty-five vertices of degree twelve.",
+        "preparer": "site-publication-7d9f401093d51c6ecc6e609691a48adf95c30a2e",
+        "reviewer": "site-review-fMph8f6XwOl_yuycdYzSFWABDCn36QlMvS-lc-LYzOo",
+        "source_sha256": "baff0b854649021e79b7d9a87d167cf4a747dba0d8818485c894e042b69e3261",
+        "target_digest": "3a9e3fcafee0116ca9d2098ecbbc5c3ee4d75321ac7f3ef89ee4fea66ecd5f17"
+      },
       "source": {
         "authors": [
           "César Bispo",
@@ -36,7 +60,7 @@
         "revision": "7d9f401093d51c6ecc6e609691a48adf95c30a2e",
         "sha256": "baff0b854649021e79b7d9a87d167cf4a747dba0d8818485c894e042b69e3261"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "3a9e3fcafee0116ca9d2098ecbbc5c3ee4d75321ac7f3ef89ee4fea66ecd5f17"
     }
   }
