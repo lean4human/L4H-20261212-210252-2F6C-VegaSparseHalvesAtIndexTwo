@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The y-deleted case differs from the full case and is expressly quantified by the deletion flag.",
+      "clause": "source-claim",
+      "conclusion": "The conclusion establishes a sparse half for each of these two types of blow-up.",
+      "definitions": "The retained border classes form the pentagon. The two center choices give thirteen and twelve base vertices.",
+      "dependencies": "The source uses the two size criteria from equation five point one, relabelings, and completion of a red or blue border.",
+      "hypotheses": "The class map must be surjective onto retained labels, have exact blow-up adjacency and meet the strict degree inequality.",
+      "nonvacuity": "Both base graphs have nonempty assignments for the class condition, so the domain is concrete.",
+      "quantifiers": "The index is fixed by hypothesis to two and red zero remains. The deletion choice for y is arbitrary.",
+      "scope_and_credit": "The other single deletion is handled by the separate isomorphism from equation two point one.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "fbebb0d2930ded0e618836dae87d764670f33397a23b6afb51920636b8d686de",
+  "repository": "lean4human/L4H-20261212-210252-2F6C-VegaSparseHalvesAtIndexTwo",
+  "reviewer_operation": "site-review-fMph8f6XwOl_yuycdYzSFWABDCn36QlMvS-lc-LYzOo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The fixed edition location, frozen manuscript and exact Lean target were independently compared. Both byte digests and the actual clause strings match. The conclusion establishes a sparse half for each of these two types of blow-up. The other single deletion is handled by the separate isomorphism from equation two point one. The source location is Section 5, pages 9 and 10, Lemma 5.2. The class map must be surjective onto retained labels, have exact blow-up adjacency and meet the strict degree inequality.",
+  "source_digest": "baff0b854649021e79b7d9a87d167cf4a747dba0d8818485c894e042b69e3261",
+  "target_id": "proposition"
+}
